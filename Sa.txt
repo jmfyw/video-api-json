@@ -417,6 +417,9 @@
 2026年新年好,https://sns-video-hw.xhscdn.com/stream/79/110/258/01e999f12848ffcd4f0370019c81579c50_258.mp4
 康定情歌DJ,https://sns-video-hw.xhscdn.com/stream/1/110/258/01e996e5a57cbcbc010370019c7572508f_258.mp4
 心心相印DJ,https://sns-video-hw.xhscdn.com/stream/79/110/258/01e99147c92f2a314f0370019c5f828aeb_258.mp4
+跑高速必听DJ4,https://k0u74ya2y53y1fzw2408x8752x0x101xx1fz.djvod.ndcimgs.com/vod-rt-remux/hls-ts/v0/REALTIME_REMUX_TS_4999/video-def/enc_5211227937633480951_b.mp4/5211227937633480951_77f2c98afa74b370_9356_hlsob.m3u8
+跑高速必听DJ5,https://alimov2.a.kwimgs.com/vod-rt-remux/hls-ts/v0/REALTIME_REMUX_TS_4999/video-def/enc_5240219842230193591_b.mp4/5240219842230193591_772b761226e347bd_6181_hlsob.m3u8
+全中文劲爆DJ5,https://k0udeyd8ybcy1bz.djvod.ndcimgs.com/vod-rt-remux/hls-ts/v0/REALTIME_REMUX_TS_4999/video-def/enc_5188146973179253256_b.mp4/5188146973179253256_bc52869bb2e76ded_2786_hlsob.m3u8
 爱的世界只有你DJ,https://sns-video-hw.xhscdn.com/stream/79/110/258/01e99145c2281f334f0370019c5f7b7336_258.mp4
 忘川河边哭一场DJ,https://sns-video-hw.xhscdn.com/stream/1/110/258/01e8a435ddb8716d0103700198c17365c6_258.mp4
 等你等了那么久DJ,https://sns-video-hw.xhscdn.com/stream/79/110/258/01e9120b456135cf4f0370019a6e7cb78f_258.mp4
