@@ -246,7 +246,6 @@ R&B微醺版3,https://preview-src.dj.net:4431/20260212/445103/a60cc53deeff9a3b3a
 路虎极光,https://preview-src.dj.net:4432/2013/6663.mp4
 车载中文Ⅱ,https://preview-src.dj.net:4432/2013/6670.mp4
 车载慢歌,https://preview-src.dj.net:4432/2016/323995.mp4
-电台情歌,https://preview-src.dj.net:4431/%E8%BD%BB%E6%AD%8C%E7%B2%BE%E9%80%89/%E7%94%B5%E5%8F%B0%E6%83%85%E6%AD%8C.mp3
 中文连唱,https://preview-src.dj.net:4432/2016/323932.mp4
 精选女声Ⅲ,https://preview-src.dj.net:4432/2015/323906.mp4
 醉人女声,https://preview-src.dj.net:4432/2016/324186.mp4
@@ -263,7 +262,6 @@ R&B微醺版3,https://preview-src.dj.net:4431/20260212/445103/a60cc53deeff9a3b3a
 经典女声,https://preview-src.dj.net:4432/2013/7226.mp4
 经典女声Ⅱ,https://preview-src.dj.net:4432/2015/7869.mp4
 最美和声,https://preview-src.dj.net:4432/2013/7049.mp4
-待客音乐,https://preview-src.dj.net:4431/%E8%BD%BB%E6%AD%8C%E7%B2%BE%E9%80%89/%E5%BE%85%E5%AE%A2%E9%9F%B3%E4%B9%9015.07.mp3
 抒情中文Ⅲ,https://preview-src.dj.net:4432/2015/323898.mp4
 抒情女声Ⅱ,https://preview-src.dj.net:4432/2015/7977.mp4
 伤感女声Ⅴ,https://preview-src.dj.net:4432/2015/8071.mp4
